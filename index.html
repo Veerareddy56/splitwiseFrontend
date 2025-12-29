@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login/registerForm">
+        <div id="loginForm">
+            <h2>login</h2>
+            <label for="userName">username:</label>
+            <input type="text" id="userName" required><br>
+            <label for="mobile">mobile:</label>
+            <input type="text" name="mobile" id="mobile" required><br>
+            <button id="loginBtn">login</button><br>
+            <button id="register">register</button>
+        </div>
+        <div id="registerForm" style="display: none;">
+            <h2>register</h2>
+            <label for="regUsername">Username</label>
+            <input type="text" id="regUsername" required><br>
+            <label for="regMobile">Mobile</label>
+            <input type="text" id="regMobile" required><br>
+            <button id="registerBtn">register</button>
+            <button id="login">login</button>
+        </div>
+    </div>
+    <div id="homePage" style="display: none;">
+        <button id="backBtn">back</button>
+        <h4 id="balanceSheetMsg"></h4>
+        <div id="groups">   
+        </div>
+        <div id="groupDetailsView">
+        </div>
+        <div id="expenseDetailsView"></div>
+        <div id="createBtns">
+            <button id="createGroup">Start a new group</button>
+            <button id="createExpense">Add Expense</button>
+        </div> 
+        <div id="groupForm" style="display: none;">
+            <label for="groupName">Group name</label>
+            <input type="text" id="groupName">
+            <button id="createGroupBtn">create</button>
+        </div>
+        <div id="expenseForm" style="display: none;">
+            <label for="description">discription</label>
+            <input type="text" id="description" required><br>
+            <label for="expenseAmount">Amount</label>
+            <input type="text" id="expenseAmount" required><br>
+            <label for="paidByUserName">PaidByUserName</label>
+            <input type="text" id="paidByUserName" required><br>
+            <label for="splitType">splitType</label>
+            <select name="splitType" id="splitType">
+                <option value="" selected disabled>---Select---</option>
+                <option value="EQUAL">Equally</option>
+            </select>
+            <button id="expenseCreateBtn">create</button>
+            <button id="cancelExpense">cancel</button>
+        </div>
+        <div id="userProfile">
+        </div>  
+        <div id="navBar">
+            <button id="groupsBtn">groups</button>
+            <button id="profileBtn">Profile</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ================= COMMON ================= */
+button {
+    padding: 10px 16px;
+    margin: 6px 4px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2ecc71;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+input,
+select {
+    padding: 10px;
+    margin: 6px 0;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ================= AUTH (LOGIN / REGISTER) ================= */
+#authContainer {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+/* Card */
+#loginForm,
+#registerForm {
+    width: 380px;
+    background: white;
+    padding: 35px 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.5s ease;
+}
+
+/* Titles */
+#loginForm h2,
+#registerForm h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #2c3e50;
+}
+
+/* Labels */
+#loginForm label,
+#registerForm label {
+    font-size: 13px;
+    color: #777;
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* Inputs */
+#loginForm input,
+#registerForm input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+#loginForm input:focus,
+#registerForm input:focus {
+    border-color: #2ecc71;
+    box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.25);
+    outline: none;
+}
+
+/* Primary buttons */
+#loginBtn,
+#registerBtn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+/* Switch buttons */
+#showRegisterBtn,
+#showLoginBtn {
+    width: 100%;
+    background: transparent;
+    color: #27ae60;
+    border: 2px solid #27ae60;
+    margin-top: 10px;
+}
+
+#showRegisterBtn:hover,
+#showLoginBtn:hover {
+    background: #27ae60;
+    color: white;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= HOME PAGE ================= */
+#homePage {
+    max-width: 900px;
+    margin: 20px auto 90px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= NAV BAR ================= */
+#navBar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #34495e;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+}
+
+#navBar button {
+    background: transparent;
+    color: white;
+    font-size: 16px;
+}
+
+#navBar button:hover {
+    color: #2ecc71;
+}
+
+/* ================= BALANCE ================= */
+#balanceSheetMsg {
+    margin: 10px 0;
+    font-weight: bold;
+    color: #e67e22;
+}
+
+/* ================= GROUP LIST ================= */
+#groups div {
+    padding: 14px;
+    margin: 8px 0;
+    border-radius: 10px;
+    background: #ecf0f1;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#groups div:hover {
+    background: #dfe6e9;
+}
+
+/* ================= GROUP DETAILS ================= */
+#groupDetailsView h3 {
+    margin-bottom: 6px;
+}
+
+#groupDetailsView h4 {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+#groupDetailsView > div > div {
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+/* ================= EXPENSE DETAILS ================= */
+#expenseDetailsView {
+    padding: 10px;
+}
+
+#expenseDetailsView div {
+    background: #f4f6f7;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#expenseDetailsView p {
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+/* ================= CREATE BUTTONS ================= */
+#createBtns {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+/* ================= FORMS ================= */
+#groupForm,
+#expenseForm {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* ================= BACK BUTTON ================= */
+#backBtn {
+    background-color: #3498db;
+}
+
+#backBtn:hover {
+    background-color: #2980b9;
+}
+
+/* ================= USER PROFILE ================= */
+#userProfile {
+    padding: 15px;
+}
+
+#userProfile h3 {
+    margin-bottom: 5px;
+}
+
+#userProfile p {
+    color: #555;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+    #homePage {
+        margin-bottom: 100px;
+    }
+
+    #loginForm,
+    #registerForm {
+        width: 90%;
+    }
+}
